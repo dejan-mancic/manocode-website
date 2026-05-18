@@ -1,6 +1,6 @@
 # manocode.com
 
-Static landing page for Manocode preduzetnik (the studio behind FitExl).
+Static landing page for Manocode (the studio behind FitExl).
 
 ## Local preview
 
