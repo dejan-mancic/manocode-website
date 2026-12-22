@@ -230,7 +230,6 @@ footer {
 }
 
 .product-card-header img { border-radius: 14px; }
-.screenbridge-icon { filter: hue-rotate(-65deg) saturate(0.8); }
 
 @media (max-width: 920px) {
   .product-grid { grid-template-columns: 1fr; }
