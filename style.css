@@ -164,6 +164,43 @@ a.product-card:hover {
   padding: 4px 10px;
 }
 
+.release {
+  text-decoration: none;
+  text-transform: none;
+}
+
+.release:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.install {
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.install summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.install summary:hover {
+  text-decoration: underline;
+}
+
+.install pre {
+  margin: 0;
+  padding: 12px 8px;
+  background: var(--bg);
+  border-radius: var(--radius-md);
+  color: var(--text);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+}
+
 .product-desc {
   color: var(--text-secondary);
   font-size: 15px;
