@@ -1,25 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
-  <defs>
-    <linearGradient id="forest" x2=".75" y2="1">
-      <stop stop-color="#071308"/>
-      <stop offset="1" stop-color="#123e19"/>
-    </linearGradient>
-    <linearGradient id="lime" x2=".3" y2="1">
-      <stop stop-color="#abff83"/>
-      <stop offset="1" stop-color="#42ea47"/>
-    </linearGradient>
-    <linearGradient id="ivory" x2=".3" y2="1">
-      <stop stop-color="#fff"/>
-      <stop offset="1" stop-color="#dbffda"/>
-    </linearGradient>
-    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
-      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-opacity=".55"/>
-    </filter>
-  </defs>
-  <rect x="16" y="16" width="224" height="224" rx="52" fill="url(#forest)" stroke="#35603a" stroke-width="2"/>
-  <g fill="none" stroke-width="18" filter="url(#shadow)">
-    <rect x="42" y="68" width="122" height="80" rx="22" stroke="url(#lime)"/>
-    <rect x="92" y="108" width="122" height="80" rx="22" stroke="url(#ivory)"/>
-    <path d="M164 93v33" stroke="#74f563"/>
+  <rect x="14" y="14" width="228" height="228" rx="56" fill="#000"/>
+  <g fill="none" stroke="#39ff14" stroke-width="16">
+    <rect x="43" y="68" width="120" height="80" rx="22"/>
+    <path d="M93 130v36" stroke="#000" stroke-width="28"/>
+    <rect x="93" y="108" width="120" height="80" rx="22"/>
+    <path d="M163 90v36" stroke="#000" stroke-width="28"/>
+    <path d="M163 90v36"/>
   </g>
 </svg>
