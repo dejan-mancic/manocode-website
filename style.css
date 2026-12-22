@@ -8,7 +8,7 @@
   --border: #1f1f1f;
   --text: #ffffff;
   --text-secondary: #a3a3a3;
-  --text-tertiary: #6b6b6b;
+  --text-tertiary: #999;
   --accent: #39ff14;
   --accent-glow: rgba(57, 255, 20, 0.35);
   --accent-dim: rgba(57, 255, 20, 0.15);
@@ -17,7 +17,7 @@
   --radius-lg: 16px;
   --radius-xl: 20px;
 
-  --content-max: 720px;
+  --content-max: 1112px;
 }
 
 * {
@@ -51,12 +51,12 @@ body {
    Hero
    --------------------------------------------------------------------------- */
 .hero {
-  padding: 96px 0 64px;
+  padding: 72px 0 36px;
   text-align: center;
 }
 
 .brand {
-  font-size: 56px;
+  font-size: clamp(26px, 8vw, 56px);
   font-weight: 900;
   letter-spacing: 0.12em;
   margin: 0 0 16px;
@@ -69,18 +69,6 @@ body {
   margin: 0 0 24px;
   color: var(--text-secondary);
   letter-spacing: 0.02em;
-}
-
-.lead {
-  max-width: 480px;
-  margin: 0 auto;
-  color: var(--text-secondary);
-  font-size: 16px;
-}
-
-.accent {
-  color: var(--accent);
-  font-weight: 600;
 }
 
 /* ---------------------------------------------------------------------------
@@ -123,13 +111,14 @@ body {
    --------------------------------------------------------------------------- */
 .product-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 420px));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
   justify-content: center;
 }
 
 .product-card {
-  display: block;
+  display: flex;
+  flex-direction: column;
   background: var(--bg-dark);
   border: 1px solid var(--border);
   border-radius: var(--radius-xl);
@@ -140,7 +129,7 @@ body {
     transform 0.2s ease;
 }
 
-.product-card:hover {
+a.product-card:hover {
   border-color: var(--accent);
   box-shadow: 0 0 0 1px var(--accent-dim), 0 0 24px var(--accent-dim);
   transform: translateY(-2px);
@@ -179,10 +168,11 @@ body {
   color: var(--text-secondary);
   font-size: 15px;
   line-height: 1.6;
-  margin: 0 0 20px;
+  margin: 8px 0 20px;
 }
 
 .product-meta {
+  margin-top: auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -234,7 +224,18 @@ footer {
   .product-card {
     transition: none;
   }
-  .product-card:hover {
+  a.product-card:hover {
     transform: none;
   }
+}
+
+.product-card-header img { border-radius: 14px; }
+.screenbridge-icon { filter: hue-rotate(-65deg) saturate(0.8); }
+
+@media (max-width: 920px) {
+  .product-grid { grid-template-columns: 1fr; }
+  .container { max-width: 600px; }
+  .hero { padding: 48px 0 16px; }
+  .section { padding: 32px 0; }
+  .product-card-header { flex-wrap: wrap; }
 }
