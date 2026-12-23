@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" font-family="Helvetica, Arial, sans-serif" fill="#eee">
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#365431"/></pattern>
+    <radialGradient id="fade"><stop offset=".5" stop-color="white"/><stop offset="1"/></radialGradient>
+    <mask id="edge"><rect width="560" height="460" fill="url(#fade)"/></mask>
+    <linearGradient id="rim" x2=".8" y2="1"><stop stop-color="#a5b3a3"/><stop offset=".5" stop-color="#263126"/><stop offset="1" stop-color="#667466"/></linearGradient>
+  </defs>
+  <rect width="560" height="460" fill="url(#dots)" mask="url(#edge)"/>
+  <defs>
+    <clipPath id="clip"><rect width="380" height="224" rx="7"/></clipPath>
+    <g id="screen" clip-path="url(#clip)">
+      <rect width="380" height="224" fill="#040904"/>
+      <path fill="none" stroke="#39ff14" opacity="0.35" d="M-8 80C110 295 190 -128 260 70S360 186 400 85"/>
+      <path fill="none" stroke="#39ff14" opacity="0.37" d="M-8 84C110 287 190 -118 260 73S360 180 400 88"/>
+      <path fill="none" stroke="#39ff14" opacity="0.39" d="M-8 88C110 279 190 -108 260 76S360 174 400 91"/>
+      <path fill="none" stroke="#39ff14" opacity="0.41" d="M-8 92C110 271 190 -98 260 79S360 168 400 94"/>
+      <path fill="none" stroke="#39ff14" opacity="0.43" d="M-8 96C110 263 190 -88 260 82S360 162 400 97"/>
+      <path fill="none" stroke="#39ff14" opacity="0.44" d="M-8 100C110 255 190 -78 260 85S360 156 400 100"/>
+      <path fill="none" stroke="#39ff14" opacity="0.46" d="M-8 104C110 247 190 -68 260 88S360 150 400 103"/>
+      <path fill="none" stroke="#39ff14" opacity="0.48" d="M-8 108C110 239 190 -58 260 91S360 144 400 106"/>
+      <path fill="none" stroke="#39ff14" opacity="0.50" d="M-8 112C110 231 190 -48 260 94S360 138 400 109"/>
+      <path fill="none" stroke="#39ff14" opacity="0.52" d="M-8 116C110 223 190 -38 260 97S360 132 400 112"/>
+      <path fill="none" stroke="#39ff14" opacity="0.54" d="M-8 120C110 215 190 -28 260 100S360 126 400 115"/>
+      <path fill="none" stroke="#39ff14" opacity="0.56" d="M-8 124C110 207 190 -18 260 103S360 120 400 118"/>
+      <path fill="none" stroke="#39ff14" opacity="0.58" d="M-8 128C110 199 190 -8 260 106S360 114 400 121"/>
+      <path fill="none" stroke="#39ff14" opacity="0.60" d="M-8 132C110 191 190 2 260 109S360 108 400 124"/>
+      <path fill="none" stroke="#39ff14" opacity="0.62" d="M-8 136C110 183 190 12 260 112S360 102 400 127"/>
+      <path fill="none" stroke="#39ff14" opacity="0.64" d="M-8 140C110 175 190 22 260 115S360 96 400 130"/>
+      <path fill="none" stroke="#39ff14" opacity="0.65" d="M-8 144C110 167 190 32 260 118S360 90 400 133"/>
+      <path fill="none" stroke="#39ff14" opacity="0.67" d="M-8 148C110 159 190 42 260 121S360 84 400 136"/>
+      <path fill="none" stroke="#39ff14" opacity="0.69" d="M-8 152C110 151 190 52 260 124S360 78 400 139"/>
+      <path fill="none" stroke="#39ff14" opacity="0.71" d="M-8 156C110 143 190 62 260 127S360 72 400 142"/>
+      <path fill="none" stroke="#39ff14" opacity="0.73" d="M-8 160C110 135 190 72 260 130S360 66 400 145"/>
+      <path fill="none" stroke="#39ff14" opacity="0.75" d="M-8 164C110 127 190 82 260 133S360 60 400 148"/>
+      <path fill="none" stroke="#39ff14" opacity="0.77" d="M-8 168C110 119 190 92 260 136S360 54 400 151"/>
+      <path fill="none" stroke="#39ff14" opacity="0.79" d="M-8 172C110 111 190 102 260 139S360 48 400 154"/>
+      <path fill="none" stroke="#39ff14" opacity="0.81" d="M-8 176C110 103 190 112 260 142S360 42 400 157"/>
+      <path fill="none" stroke="#39ff14" opacity="0.82" d="M-8 180C110 95 190 122 260 145S360 36 400 160"/>
+      <path fill="none" stroke="#39ff14" opacity="0.84" d="M-8 184C110 87 190 132 260 148S360 30 400 163"/>
+      <path fill="none" stroke="#39ff14" opacity="0.86" d="M-8 188C110 79 190 142 260 151S360 24 400 166"/>
+      <path fill="none" stroke="#39ff14" opacity="0.88" d="M-8 192C110 71 190 152 260 154S360 18 400 169"/>
+      <path fill="none" stroke="#39ff14" opacity="0.90" d="M-8 196C110 63 190 162 260 157S360 12 400 172"/>
+      <path fill="none" stroke="#39ff14" opacity="0.92" d="M-8 200C110 55 190 172 260 160S360 6 400 175"/>
+      <path fill="none" stroke="#39ff14" opacity="0.94" d="M-8 204C110 47 190 182 260 163S360 0 400 178"/>
+      <path fill="none" stroke="#39ff14" opacity="0.96" d="M-8 208C110 39 190 192 260 166S360 -6 400 181"/>
+      <path fill="none" stroke="#39ff14" opacity="0.98" d="M-8 212C110 31 190 202 260 169S360 -12 400 184"/>
+    </g>
+  </defs>
+  <path d="M190 280h67l12 69 29 9H149l29-9z" fill="#222922" stroke="url(#rim)"/>
+  <rect x="20" y="52" width="406" height="254" rx="18" fill="#090a09" stroke="url(#rim)" stroke-width="3"/>
+  <use href="#screen" x="33" y="65"/>
+  <rect x="244" y="215" width="290" height="178" rx="13" fill="#050605" stroke="url(#rim)" stroke-width="3"/>
+  <use href="#screen" transform="translate(254 225) scale(.71)"/>
+  <path d="M227 392h324q0 13-20 13H247q-20 0-20-13" fill="#394139" stroke="url(#rim)"/>
+  <path d="M363 393h52" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+</svg>

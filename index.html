@@ -20,100 +20,125 @@
     <meta property="og:url" content="https://www.manocode.com/" />
 
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=apps" />
   </head>
   <body>
+    <header>
+      <nav class="container" aria-label="Main">
+        <a class="wordmark" href="#home" aria-label="Manocode home">
+          <svg width="36" height="26" viewBox="0 0 36 26" aria-hidden="true">
+            <path fill="currentColor" d="M0 24 8 2h6L6 24zm11 0 8-22h6l-8 22zm11 0 8-22h6l-8 22z"/>
+          </svg>
+          <span>Manocode</span>
+        </a>
+        <button class="toggle" aria-expanded="false" aria-controls="menu">Menu <span aria-hidden="true">+</span></button>
+        <div class="menu" id="menu">
+          <a href="#home">Home</a>
+          <a href="#gitang">Gitang</a>
+          <a href="#screenbridge">ScreenBridge</a>
+          <a href="#fitexl">FitExl</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
     <main>
-      <!-- Hero -->
-      <section class="hero">
+      <section id="home" class="hero">
+        <svg class="wave" viewBox="0 0 900 540" aria-hidden="true" fill="none" stroke="currentColor"></svg>
         <div class="container">
-          <h1 class="brand">MANOCODE</h1>
-          <p class="tagline">Independent software studio for Mac and mobile</p>
+          <h1>Manocode<span>.</span></h1>
+          <p class="tagline">Independent software studio<br>building apps for Mac and mobile.</p>
+          <a class="explore" href="#gitang">Explore products <span aria-hidden="true">↓</span></a>
         </div>
       </section>
 
-      <section class="section">
-        <div class="container">
-          <h2 class="section-title">Products</h2>
-          <div class="product-grid">
-            <a class="product-card" href="https://fitexl.com">
-              <div class="product-card-header">
-                <img src="fitexl.png" width="64" height="64" alt="" />
-                <span class="badge">Coming soon</span>
-              </div>
-              <h3 class="product-name">FitExl</h3>
-              <p class="product-desc">Track strength workouts on your phone. Log supersets and pyramid sets, then compare your lifts across sessions. Your data stays on your device.</p>
-              <div class="product-meta">
-                <span>iOS · Android</span> <span class="arrow" aria-hidden="true">→</span>
-              </div>
-            </a>
-            <article class="product-card">
-              <div class="product-card-header">
-                <img src="gitang.png" width="64" height="64" alt="" />
-                <a class="badge release" href="https://github.com/manocode-works/Gitang/releases/tag/v0.1.2" aria-label="Gitang v0.1.2 release notes">v0.1.2 ↗</a>
-              </div>
-              <h3 class="product-name">Gitang</h3>
-              <p class="product-desc">Review diffs, stage files, and follow branch history in a native Git client for Mac.</p>
-              <details class="install">
-                <summary>Install with Homebrew</summary>
-                <p>On an Apple Silicon Mac running macOS 14 or later, install <a class="link" href="https://brew.sh/">Homebrew</a> and the Xcode Command Line Tools. Run these commands in Terminal to install and launch Gitang.</p>
-                <pre><code>brew install manocode-works/tap/gitang
+      <section id="gitang" class="section product" aria-labelledby="gitang-title">
+        <div class="container showcase">
+          <div class="copy">
+            <div class="app-info">
+              <img src="gitang.png" width="54" height="54" alt="" />
+              <span>macOS</span>
+              <a class="link" href="https://github.com/manocode-works/Gitang/releases/tag/v0.1.2" aria-label="Gitang v0.1.2 release notes">v0.1.2 ↗</a>
+            </div>
+            <h2 id="gitang-title">Gitang</h2>
+            <p class="headline">See the story behind each commit.</p>
+            <p>Follow the branch graph to see where a change came from. Select a commit to read its diff, then switch to your local changes to stage individual files or entire folders.</p>
+            <p>Curious what Git just did? The command log shows each command, its output and how long it took.</p>
+            <details class="install">
+              <summary>Install with Homebrew</summary>
+              <p>On an Apple Silicon Mac running macOS 14 or later, install <a class="link" href="https://brew.sh/">Homebrew</a> and the Xcode Command Line Tools. Run these commands in Terminal to install and launch Gitang.</p>
+              <pre><code>brew install manocode-works/tap/gitang
 gitang</code></pre>
-              </details>
-              <div class="product-meta">
-                <span>macOS</span>
-                <a class="link" href="https://github.com/manocode-works/Gitang" aria-label="Gitang on GitHub">GitHub ↗</a>
-              </div>
-            </article>
-            <article class="product-card">
-              <div class="product-card-header">
-                <img src="screenbridge.svg?v=0.2.12" width="64" height="64" alt="" />
-                <a class="badge release" href="https://github.com/manocode-works/ScreenBridge/releases/tag/v0.2.12" aria-label="ScreenBridge v0.2.12 release notes">v0.2.12 ↗</a>
-              </div>
-              <h3 class="product-name">ScreenBridge</h3>
-              <p class="product-desc">Share one Mac’s screen with another on your local network. View the full desktop without cropping and control it with your keyboard and mouse.</p>
-              <details class="install">
-                <summary>Install with Homebrew</summary>
-                <p>Use two Macs on the same local network. Install <a class="link" href="https://brew.sh/">Homebrew</a> and full Xcode 26 or later on the build Mac. Run these commands on each Mac, or build once and copy the app to the other Mac.</p>
-                <pre><code>brew install manocode-works/tap/screenbridge
-screenbridge</code></pre>
-                <p>Choose Share This Mac on one Mac and View Another Mac on the other. Enter the pairing code and click Connect.</p>
-              </details>
-              <div class="product-meta">
-                <span>macOS</span>
-                <a class="link" href="https://github.com/manocode-works/ScreenBridge" aria-label="ScreenBridge on GitHub">GitHub ↗</a>
-              </div>
-            </article>
+            </details>
+            <a class="link" href="https://github.com/manocode-works/Gitang" aria-label="Gitang on GitHub">View on GitHub ↗</a>
           </div>
+          <img class="illustration" src="gitang-preview.svg" width="560" height="460" alt="A Git branch graph with a feature branch merging back into main" />
         </div>
       </section>
 
-      <section class="section">
-        <div class="container">
+      <section id="screenbridge" class="section product" aria-labelledby="screenbridge-title">
+        <div class="container showcase">
+          <div class="copy">
+            <div class="app-info">
+              <img src="screenbridge.png" width="54" height="54" alt="" />
+              <span>macOS</span>
+              <a class="link" href="https://github.com/manocode-works/ScreenBridge/releases/tag/v0.2.12" aria-label="ScreenBridge v0.2.12 release notes">v0.2.12 ↗</a>
+            </div>
+            <h2 id="screenbridge-title">ScreenBridge</h2>
+            <p class="headline">See one Mac from another.</p>
+            <p>Pair two Macs on your local network with a code. Keep the entire desktop in view or fill the second display when you want a closer look.</p>
+            <p>Each connection starts in view-only mode. Allow control on the sharing Mac when you want to use the other Mac’s keyboard and mouse.</p>
+            <details class="install">
+              <summary>Install with Homebrew</summary>
+              <p>Use two Macs on the same local network. Install <a class="link" href="https://brew.sh/">Homebrew</a> and full Xcode 26 or later on the build Mac. Run these commands on each Mac, or build once and copy the app to the other Mac.</p>
+              <pre><code>brew install manocode-works/tap/screenbridge
+screenbridge</code></pre>
+              <p>Choose Share This Mac on one Mac and View Another Mac on the other. Enter the pairing code and click Connect.</p>
+            </details>
+            <a class="link" href="https://github.com/manocode-works/ScreenBridge" aria-label="ScreenBridge on GitHub">View on GitHub ↗</a>
+          </div>
+          <img class="illustration" src="screenbridge-preview.svg" width="560" height="460" alt="A desktop display and laptop mirroring the same green wave" />
+        </div>
+      </section>
+
+      <section id="fitexl" class="section product" aria-labelledby="fitexl-title">
+        <div class="container showcase">
+          <div class="copy">
+            <div class="app-info">
+              <img src="fitexl.png" width="54" height="54" alt="" />
+              <span>iOS · Android</span>
+              <span>Coming soon</span>
+            </div>
+            <h2 id="fitexl-title">FitExl</h2>
+            <p class="headline">Track your strength training.</p>
+            <p>Log the weight and reps for each set as you train. Group exercises into supersets or build a pyramid by changing the weight from one set to the next.</p>
+            <p>Before your next workout, look back at your last session to see which lifts improved. Your training history stays on your device.</p>
+            <a class="link" href="https://fitexl.com">Visit FitExl ↗</a>
+          </div>
+          <img class="illustration" src="fitexl-preview.svg" width="560" height="460" alt="A phone displaying bench press sets and a progress chart" />
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container split">
           <h2 class="section-title">About</h2>
-          <p class="prose">
-            Manocode is an independent software studio based in Europe.
-            <br />We focus on building apps that respect your time, and don't get in your way.
-            <br />No dark patterns, no surprises, no daily nags.
-          </p>
+          <p class="prose">At Manocode, we build tools we want to use ourselves. We start with a small frustration in our daily routine and make an app that solves it.</p>
         </div>
       </section>
-
-      <!-- Contact -->
-      <section class="section">
-        <div class="container">
+      <section id="contact" class="section">
+        <div class="container split">
           <h2 class="section-title">Contact</h2>
-          <p class="prose">
-            Reach out at
-            <a class="link" href="mailto:dejan@manocode.com">dejan@manocode.com</a>.
-          </p>
+          <div>
+            <p class="prose">Have a question or feedback about an app?</p>
+            <a class="link email" href="mailto:contact@manocode.com">contact@manocode.com ↗</a>
+          </div>
         </div>
       </section>
     </main>
 
     <footer>
       <div class="container footer-inner">
-        <span class="footer-brand">MANOCODE</span>
+        <a class="footer-brand" href="#home">Back to top ↑</a>
         <span class="footer-copy">
           © <span id="year"></span> Manocode Solutions · All rights reserved.
         </span>
@@ -122,6 +147,52 @@ screenbridge</code></pre>
 
     <script>
       document.getElementById("year").textContent = new Date().getFullYear();
+
+      // Draw the contours once. The SVG scales with the hero.
+      const wave = document.querySelector(".wave");
+      for (let i = 0; i <= 60; i++) {
+        const t = i / 60;
+        const path = document.createElementNS(wave.namespaceURI, "path");
+        path.setAttribute("d", `M0 ${290 + 190*t}
+          C240 ${500 - 390*t} 285 ${-130 + 700*t} 520 ${130 + 218*t}
+          S810 ${350 - 520*t} 965 ${60 + 260*t}`);
+        path.setAttribute("opacity", 0.35 + 0.65 * t);
+        wave.append(path);
+      }
+
+      const links = [...document.querySelectorAll(".menu a")];
+      const toggle = document.querySelector(".toggle");
+      function setMenu(open) {
+        toggle.setAttribute("aria-expanded", String(open));
+        toggle.querySelector("span").textContent = open ? "−" : "+";
+      }
+      toggle.addEventListener("click", () => setMenu(toggle.getAttribute("aria-expanded") !== "true"));
+      document.addEventListener("click", event => {
+        if (!toggle.contains(event.target)) setMenu(false);
+      });
+      document.addEventListener("keydown", event => {
+        if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+          setMenu(false);
+          toggle.focus();
+        }
+      });
+      document.querySelector("nav").addEventListener("focusout", event => {
+        if (!event.currentTarget.contains(event.relatedTarget)) setMenu(false);
+      });
+      const sections = links.map(link => document.querySelector(link.hash));
+      function showCurrentSection() {
+        const atEnd = window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+        const current = atEnd ? sections.length - 1 :
+          sections.findLastIndex(section => section.getBoundingClientRect().top <= innerHeight * 0.35);
+        links.forEach((link, i) => {
+          if (i === Math.max(0, current)) link.setAttribute("aria-current", "location");
+          else link.removeAttribute("aria-current");
+        });
+      }
+      addEventListener("scroll", showCurrentSection, { passive: true });
+      addEventListener("resize", showCurrentSection);
+      document.querySelectorAll("details").forEach(item => item.addEventListener("toggle", showCurrentSection));
+      showCurrentSection();
     </script>
   </body>
 </html>
