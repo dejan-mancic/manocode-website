@@ -3,24 +3,103 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Manocode — Software studio</title>
+    <title>Free Git App and Screen Sharing for Mac | Manocode</title>
+    <link rel="canonical" href="https://www.manocode.com/" />
     <meta
       name="description"
-      content="Manocode builds FitExl for strength training, Gitang for Git on macOS, and ScreenBridge for sharing screens between Macs."
+      content="Explore Gitang, a free Git client for Mac, and ScreenBridge for Mac-to-Mac screen sharing. FitExl, a strength training tracker for iOS and Android, is coming soon."
     />
     <meta name="theme-color" content="#000000" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Manocode" />
+    <meta property="og:title" content="Manocode — Apps for Mac, iOS and Android" />
     <meta
       property="og:description"
-      content="Manocode builds FitExl for strength training, Gitang for Git on macOS, and ScreenBridge for sharing screens between Macs."
+      content="Explore Gitang, a free Git client for Mac, and ScreenBridge for Mac-to-Mac screen sharing. FitExl, a strength training tracker for iOS and Android, is coming soon."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://www.manocode.com/" />
+    <meta property="og:site_name" content="Manocode" />
+    <meta property="og:image" content="https://www.manocode.com/manocode-social.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Manocode apps for Mac, iOS and Android, with the Gitang, ScreenBridge and FitExl icons." />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Manocode — Apps for Mac, iOS and Android" />
+    <meta name="twitter:description" content="Explore Gitang, a free Git client for Mac, and ScreenBridge for Mac-to-Mac screen sharing. FitExl, a strength training tracker for iOS and Android, is coming soon." />
+    <meta name="twitter:image" content="https://www.manocode.com/manocode-social.png" />
+    <meta name="twitter:image:alt" content="Manocode apps for Mac, iOS and Android, with the Gitang, ScreenBridge and FitExl icons." />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.manocode.com/#organization",
+          "name": "Manocode",
+          "url": "https://www.manocode.com/",
+          "description": "Independent software studio building apps for Mac and mobile.",
+          "email": "contact@manocode.com",
+          "sameAs": ["https://github.com/manocode-works"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.manocode.com/#website",
+          "name": "Manocode",
+          "url": "https://www.manocode.com/",
+          "publisher": { "@id": "https://www.manocode.com/#organization" },
+          "about": [
+            { "@id": "https://www.manocode.com/#gitang" },
+            { "@id": "https://www.manocode.com/#screenbridge" },
+            { "@id": "https://www.manocode.com/#fitexl" }
+          ]
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://www.manocode.com/#gitang",
+          "name": "Gitang",
+          "url": "https://www.manocode.com/#gitang",
+          "sameAs": "https://github.com/manocode-works/Gitang",
+          "image": "https://www.manocode.com/gitang.png",
+          "description": "A native Git client for Mac that lets you review diffs, stage files and explore branch history.",
+          "applicationCategory": "DeveloperApplication",
+          "operatingSystem": "macOS 14 or later",
+          "publisher": { "@id": "https://www.manocode.com/#organization" },
+          "offers": { "@type": "Offer", "price": 0 }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://www.manocode.com/#screenbridge",
+          "name": "ScreenBridge",
+          "url": "https://www.manocode.com/#screenbridge",
+          "sameAs": "https://github.com/manocode-works/ScreenBridge",
+          "image": "https://www.manocode.com/screenbridge.png",
+          "description": "Share a Mac screen with another Mac on your local network, with optional keyboard and mouse control.",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "macOS",
+          "publisher": { "@id": "https://www.manocode.com/#organization" },
+          "offers": { "@type": "Offer", "price": 0 }
+        },
+        {
+          "@type": "MobileApplication",
+          "@id": "https://www.manocode.com/#fitexl",
+          "name": "FitExl",
+          "url": "https://www.manocode.com/#fitexl",
+          "image": "https://www.manocode.com/fitexl.png",
+          "description": "A strength training tracker for logging sets, reps and weights and comparing workouts. Coming soon to iOS and Android.",
+          "applicationCategory": "HealthApplication",
+          "operatingSystem": ["iOS", "Android"],
+          "publisher": { "@id": "https://www.manocode.com/#organization" }
+        }
+      ]
+    }
+    </script>
 
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <link rel="stylesheet" href="style.css?v=apps" />
+    <link rel="stylesheet" href="style.css?v=product-links" />
   </head>
   <body>
     <header>
@@ -58,19 +137,12 @@
             <div class="app-info">
               <img src="gitang.png" width="54" height="54" alt="" />
               <span>macOS</span>
-              <a class="link" href="https://github.com/manocode-works/Gitang/releases/tag/v0.1.2" aria-label="Gitang v0.1.2 release notes">v0.1.2 ↗</a>
+              <a class="link" href="https://github.com/manocode-works/Gitang" aria-label="Gitang on GitHub">GitHub</a>
             </div>
-            <h2 id="gitang-title">Gitang</h2>
-            <p class="headline">See the story behind each commit.</p>
-            <p>Follow the branch graph to see where a change came from. Select a commit to read its diff, then switch to your local changes to stage individual files or entire folders.</p>
+            <h2 id="gitang-title"><a href="gitang/index.html">Gitang</a> <span class="headline">Free Git app for Mac</span></h2>
+            <p>Gitang is a native Git client for macOS. Follow the branch graph to see where a change came from. Select a commit to read its diff, then switch to your local changes to stage individual files or entire folders.</p>
             <p>Curious what Git just did? The command log shows each command, its output and how long it took.</p>
-            <details class="install">
-              <summary>Install with Homebrew</summary>
-              <p>On an Apple Silicon Mac running macOS 14 or later, install <a class="link" href="https://brew.sh/">Homebrew</a> and the Xcode Command Line Tools. Run these commands in Terminal to install and launch Gitang.</p>
-              <pre><code>brew install manocode-works/tap/gitang
-gitang</code></pre>
-            </details>
-            <a class="link" href="https://github.com/manocode-works/Gitang" aria-label="Gitang on GitHub">View on GitHub ↗</a>
+            <a class="link" href="gitang/index.html" aria-label="Learn more about Gitang">Learn more →</a>
           </div>
           <img class="illustration" src="gitang-preview.svg" width="560" height="460" alt="A Git branch graph with a feature branch merging back into main" />
         </div>
@@ -82,20 +154,12 @@ gitang</code></pre>
             <div class="app-info">
               <img src="screenbridge.png" width="54" height="54" alt="" />
               <span>macOS</span>
-              <a class="link" href="https://github.com/manocode-works/ScreenBridge/releases/tag/v0.2.12" aria-label="ScreenBridge v0.2.12 release notes">v0.2.12 ↗</a>
+              <a class="link" href="https://github.com/manocode-works/ScreenBridge" aria-label="ScreenBridge on GitHub">GitHub</a>
             </div>
-            <h2 id="screenbridge-title">ScreenBridge</h2>
-            <p class="headline">See one Mac from another.</p>
-            <p>Pair two Macs on your local network with a code. Keep the entire desktop in view or fill the second display when you want a closer look.</p>
+            <h2 id="screenbridge-title"><a href="screenbridge/index.html">ScreenBridge</a> <span class="headline">Free screen sharing for Mac</span></h2>
+            <p>Share your screen with another Mac on the same local network. Enter a pairing code to connect. Keep the entire desktop in view or fill the second display when you want a closer look.</p>
             <p>Each connection starts in view-only mode. Allow control on the sharing Mac when you want to use the other Mac’s keyboard and mouse.</p>
-            <details class="install">
-              <summary>Install with Homebrew</summary>
-              <p>Use two Macs on the same local network. Install <a class="link" href="https://brew.sh/">Homebrew</a> and full Xcode 26 or later on the build Mac. Run these commands on each Mac, or build once and copy the app to the other Mac.</p>
-              <pre><code>brew install manocode-works/tap/screenbridge
-screenbridge</code></pre>
-              <p>Choose Share This Mac on one Mac and View Another Mac on the other. Enter the pairing code and click Connect.</p>
-            </details>
-            <a class="link" href="https://github.com/manocode-works/ScreenBridge" aria-label="ScreenBridge on GitHub">View on GitHub ↗</a>
+            <a class="link" href="screenbridge/index.html" aria-label="Learn more about ScreenBridge">Learn more →</a>
           </div>
           <img class="illustration" src="screenbridge-preview.svg" width="560" height="460" alt="A desktop display and laptop mirroring the same green wave" />
         </div>
@@ -113,7 +177,6 @@ screenbridge</code></pre>
             <p class="headline">Track your strength training.</p>
             <p>Log the weight and reps for each set as you train. Group exercises into supersets or build a pyramid by changing the weight from one set to the next.</p>
             <p>Before your next workout, look back at your last session to see which lifts improved. Your training history stays on your device.</p>
-            <a class="link" href="https://fitexl.com">Visit FitExl ↗</a>
           </div>
           <img class="illustration" src="fitexl-preview.svg" width="560" height="460" alt="A phone displaying bench press sets and a progress chart" />
         </div>
@@ -191,7 +254,6 @@ screenbridge</code></pre>
       }
       addEventListener("scroll", showCurrentSection, { passive: true });
       addEventListener("resize", showCurrentSection);
-      document.querySelectorAll("details").forEach(item => item.addEventListener("toggle", showCurrentSection));
       showCurrentSection();
     </script>
   </body>

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ScreenBridge — Free screen sharing for Mac | Manocode</title>
+    <meta name="description" content="Share one Mac’s screen with another on your local network. ScreenBridge supports fullscreen viewing and optional keyboard and mouse control." />
+    <link rel="canonical" href="https://www.manocode.com/screenbridge/" />
+    <link rel="icon" href="../favicon.svg" />
+    <link rel="stylesheet" href="../style.css?v=apps" />
+    <link rel="stylesheet" href="../product.css" />
+    <meta name="theme-color" content="#000000" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Manocode" />
+    <meta property="og:title" content="ScreenBridge — Free screen sharing for Mac | Manocode" />
+    <meta property="og:description" content="Share one Mac’s screen with another on your local network. ScreenBridge supports fullscreen viewing and optional keyboard and mouse control." />
+    <meta property="og:url" content="https://www.manocode.com/screenbridge/" />
+    <meta property="og:image" content="https://www.manocode.com/screenbridge/receiver.png" />
+    <meta property="og:image:alt" content="ScreenBridge showing a remembered Mac and the Connect button in View Another Mac" />
+    <meta property="og:image:width" content="1936" />
+    <meta property="og:image:height" content="1272" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "@id": "https://www.manocode.com/#screenbridge",
+      "name": "ScreenBridge",
+      "url": "https://www.manocode.com/screenbridge/",
+      "description": "Share one Mac’s screen with another on your local network. ScreenBridge supports fullscreen viewing and optional keyboard and mouse control.",
+      "sameAs": "https://github.com/manocode-works/ScreenBridge",
+      "image": "https://www.manocode.com/screenbridge.png",
+      "screenshot": "https://www.manocode.com/screenbridge/receiver.png",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "macOS",
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.manocode.com/#organization",
+        "name": "Manocode",
+        "url": "https://www.manocode.com/"
+      },
+      "offers": { "@type": "Offer", "price": 0 }
+    }
+    </script>
+  </head>
+  <body>
+    <header>
+      <nav class="container" aria-label="Main">
+        <a class="wordmark" href="../index.html" aria-label="Manocode home">
+          <svg width="36" height="26" viewBox="0 0 36 26" aria-hidden="true">
+            <path fill="currentColor" d="M0 24 8 2h6L6 24zm11 0 8-22h6l-8 22zm11 0 8-22h6l-8 22z"/>
+          </svg>
+          <span>Manocode</span>
+        </a>
+        <div class="product-nav">
+          <a href="#guide">How it works</a>
+          <a href="#faq">FAQ</a>
+          <a href="#install">Install ↓</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="intro">
+        <div class="container showcase">
+          <div>
+            <div class="identity"><img src="../screenbridge.png" width="54" height="54" alt="" />ScreenBridge</div>
+            <h1>Free screen sharing for Mac<span>.</span></h1>
+            <p>Watch a task running on your desktop Mac from your MacBook. Pair the two Macs on your local network, then choose whether to allow keyboard and mouse control.</p>
+            <div class="actions">
+              <a class="explore" href="#install">Install ScreenBridge <span aria-hidden="true">↓</span></a>
+              <a class="link" href="https://github.com/manocode-works/ScreenBridge">GitHub ↗</a>
+            </div>
+          </div>
+          <a class="preview" href="receiver.png" aria-label="Open full-size ScreenBridge screenshot">
+            <img src="receiver.png" width="1936" height="1272" alt="ScreenBridge showing a remembered Mac and the Connect button in View Another Mac" />
+          </a>
+        </div>
+      </section>
+      <section class="section" id="guide">
+        <div class="container">
+          <h2 class="section-title">How to share a screen between Macs</h2>
+          <ol class="steps">
+            <li>
+              <h3>Choose a display</h3>
+              <p>Open the same version of ScreenBridge on both Macs. On the first Mac, choose Share This Mac, select a display and click Start Sharing.</p>
+            </li>
+            <li>
+              <h3>Pair the Macs</h3>
+              <p>On the second Mac, choose View Another Mac. Enter the code shown on the first Mac and click Connect. Choose Fit to see the whole desktop.</p>
+            </li>
+            <li>
+              <h3>Decide who can control it</h3>
+              <p>Every session starts in view-only mode. To grant a trusted viewer keyboard and mouse access, click Allow Control on the sharing Mac. Stop Control keeps the video running.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="section" id="install">
+        <div class="container setup">
+          <div>
+            <h2 class="section-title">Install ScreenBridge</h2>
+            <p>ScreenBridge runs on Apple Silicon and Intel Macs and targets macOS 12.3 or later. Building requires full Xcode 26 or later. Open Xcode once to finish setup.</p>
+            <p>Install <a class="link" href="https://brew.sh/">Homebrew</a>, then run these commands in Terminal. Build on both Macs, or build once and copy the entire ScreenBridge.app to the second Mac.</p>
+            <a class="link" href="https://github.com/manocode-works/ScreenBridge#build-from-source">Build from source ↗</a>
+          </div>
+          <div class="terminal">
+            <div>Terminal</div>
+            <pre><code>brew tap manocode-works/tap
+brew install manocode-works/tap/screenbridge
+screenbridge</code></pre>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="faq">
+        <div class="container">
+          <h2 class="section-title">Common questions</h2>
+          <details>
+            <summary>Which macOS permissions do I need?</summary>
+            <p>Allow Local Network on both Macs if prompted. The sharing Mac needs Screen Recording permission. Quit and reopen ScreenBridge after granting it. Accessibility permission is only needed for remote control.</p>
+          </details>
+          <details>
+            <summary>Can I reconnect without a new pairing code?</summary>
+            <p>Select Remember this Mac before connecting and confirm on the sharing Mac. Next time, start sharing and click Connect on the viewer. You still approve remote control for each session.</p>
+          </details>
+          <details>
+            <summary>Can I use fullscreen without cropping the desktop?</summary>
+            <p>Yes. Choose Fit to keep the entire desktop visible. If the screens have different proportions, you’ll see bars around the picture. Fill uses the whole viewer display and can crop the edges.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer-inner">
+        <a class="footer-brand" href="../index.html">← Manocode</a>
+        <a class="link" href="../gitang/index.html">Explore Gitang →</a>
+        <a class="link" href="mailto:contact@manocode.com">contact@manocode.com</a>
+      </div>
+    </footer>
+  </body>
+</html>

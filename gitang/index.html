@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gitang — Free Git client for Mac | Manocode</title>
+    <meta name="description" content="Explore branches, review diffs and stage files with Gitang, a free native Git app for Apple Silicon Macs. Install with Homebrew or build from source." />
+    <link rel="canonical" href="https://www.manocode.com/gitang/" />
+    <link rel="icon" href="../favicon.svg" />
+    <link rel="stylesheet" href="../style.css?v=apps" />
+    <link rel="stylesheet" href="../product.css" />
+    <meta name="theme-color" content="#000000" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Manocode" />
+    <meta property="og:title" content="Gitang — Free Git client for Mac | Manocode" />
+    <meta property="og:description" content="Explore branches, review diffs and stage files with Gitang, a free native Git app for Apple Silicon Macs. Install with Homebrew or build from source." />
+    <meta property="og:url" content="https://www.manocode.com/gitang/" />
+    <meta property="og:image" content="https://www.manocode.com/gitang/history.png" />
+    <meta property="og:image:alt" content="Gitang showing its branch graph, commit history and the diff for a selected file" />
+    <meta property="og:image:width" content="2560" />
+    <meta property="og:image:height" content="1620" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "@id": "https://www.manocode.com/#gitang",
+      "name": "Gitang",
+      "url": "https://www.manocode.com/gitang/",
+      "description": "Explore branches, review diffs and stage files with Gitang, a free native Git app for Apple Silicon Macs. Install with Homebrew or build from source.",
+      "sameAs": "https://github.com/manocode-works/Gitang",
+      "image": "https://www.manocode.com/gitang.png",
+      "screenshot": "https://www.manocode.com/gitang/history.png",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "macOS",
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.manocode.com/#organization",
+        "name": "Manocode",
+        "url": "https://www.manocode.com/"
+      },
+      "offers": { "@type": "Offer", "price": 0 }
+    }
+    </script>
+  </head>
+  <body>
+    <header>
+      <nav class="container" aria-label="Main">
+        <a class="wordmark" href="../index.html" aria-label="Manocode home">
+          <svg width="36" height="26" viewBox="0 0 36 26" aria-hidden="true">
+            <path fill="currentColor" d="M0 24 8 2h6L6 24zm11 0 8-22h6l-8 22zm11 0 8-22h6l-8 22z"/>
+          </svg>
+          <span>Manocode</span>
+        </a>
+        <div class="product-nav">
+          <a href="#guide">How it works</a>
+          <a href="#faq">FAQ</a>
+          <a href="#install">Install ↓</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="intro">
+        <div class="container showcase">
+          <div>
+            <div class="identity"><img src="../gitang.png" width="54" height="54" alt="" />Gitang</div>
+            <h1>Free Git client for Mac<span>.</span></h1>
+            <p>See where a change came from before you commit the next one. Gitang puts your branch graph, file diffs and Git command history in one native macOS app.</p>
+            <div class="actions">
+              <a class="explore" href="#install">Install Gitang <span aria-hidden="true">↓</span></a>
+              <a class="link" href="https://github.com/manocode-works/Gitang">GitHub ↗</a>
+            </div>
+          </div>
+          <a class="preview" href="history.png" aria-label="Open full-size Gitang screenshot">
+            <img src="history.png" width="2560" height="1620" alt="Gitang showing its branch graph, commit history and the diff for a selected file" />
+          </a>
+        </div>
+      </section>
+      <section class="section" id="guide">
+        <div class="container">
+          <h2 class="section-title">From a branch to a commit</h2>
+          <ol class="steps">
+            <li>
+              <h3>Explore a branch</h3>
+              <p>Press ⌘O to open a repository. Click a branch to find its latest commit in the graph. Double-click when you’re ready to switch branches.</p>
+            </li>
+            <li>
+              <h3>Review the diff</h3>
+              <p>Choose Local Changes and use the arrow keys to move between files. Shift-click to select a range, or ⌘-click to pick individual files to stage.</p>
+            </li>
+            <li>
+              <h3>Commit and sync</h3>
+              <p>Enter a commit message and choose Commit. The count on Push shows outgoing commits. Choose Fetch to see how many commits are waiting on Pull.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="section" id="install">
+        <div class="container setup">
+          <div>
+            <h2 class="section-title">Install Gitang</h2>
+            <p>You’ll need an Apple Silicon Mac running macOS 14 or later, Git and the Xcode Command Line Tools.</p>
+            <p>Install <a class="link" href="https://brew.sh/">Homebrew</a>, then run these commands in Terminal. The first build can take a few minutes. Once installed, run <code>gitang</code> to open the app.</p>
+            <a class="link" href="https://github.com/manocode-works/Gitang#build-from-source">Build from source ↗</a>
+          </div>
+          <div class="terminal">
+            <div>Terminal</div>
+            <pre><code>brew tap manocode-works/tap
+brew install manocode-works/tap/gitang
+gitang</code></pre>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="faq">
+        <div class="container">
+          <h2 class="section-title">Common questions</h2>
+          <details>
+            <summary>Can I use Gitang with my existing repositories?</summary>
+            <p>Yes. Open a local repository with ⌘O. Gitang uses your Mac’s Git configuration and credentials. Check your commit name, email and remote under the person icon before your first commit.</p>
+          </details>
+          <details>
+            <summary>Can I see the Git commands behind each action?</summary>
+            <p>Click the terminal icon to open the Git Command Log. Each entry shows the command, its output and how long it took.</p>
+          </details>
+          <details>
+            <summary>Can I work on two branches at once?</summary>
+            <p>If you use Git worktrees, open a worktree from the sidebar to inspect its branch in a separate tab. Use the + button to browse recent repositories and contributor statistics.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer-inner">
+        <a class="footer-brand" href="../index.html">← Manocode</a>
+        <a class="link" href="../screenbridge/index.html">Explore ScreenBridge →</a>
+        <a class="link" href="mailto:contact@manocode.com">contact@manocode.com</a>
+      </div>
+    </footer>
+  </body>
+</html>
